@@ -1,0 +1,7 @@
+loaded_h_0(function(_){var window=this;
+_.n5b=_.y("UBXHI",[]);
+_.v("UBXHI");
+_.o5b=class extends _.ms{constructor(){super();this.loaded=!1;this.root=this.getRoot()}oa(){if(!this.loaded){var a=_.pi(this.root.getData("src"));a&&(a!==this.root.Vc("src")&&_.po(this.root,"src",a),this.root.setData("src",null));this.loaded=!0}}};_.o5b.prototype.$wa$QT8fkf=function(){return this.oa};_.os(_.n5b,_.o5b);
+_.x();
+});
+// Google Inc.
